@@ -2,451 +2,969 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>SANA – Privacy Policy</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SANA Privacy Policy</title>
   <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap');
+
     :root {
+      --navy: #0e1626;
+      --navy-mid: #1e2d45;
       --green: #10b981;
-      --green-dim: rgba(16,185,129,0.1);
-      --green-border: rgba(16,185,129,0.25);
-      --bg: #0e1626;
-      --surface: #111827;
-      --border: #1f2937;
-      --text: #f0f4f8;
-      --muted: #9ca3af;
+      --gold: #D4AF37;
+      --white: #ffffff;
+      --white-70: rgba(255,255,255,0.7);
+      --white-40: rgba(255,255,255,0.4);
+      --white-15: rgba(255,255,255,0.08);
     }
+
     * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
     body {
-      background: var(--bg);
-      color: var(--text);
+      background: var(--navy);
+      color: var(--white);
       font-family: 'DM Sans', sans-serif;
-      font-weight: 300;
-      line-height: 1.8;
+      font-size: 15px;
+      line-height: 1.7;
     }
+
+    /* ── Header ── */
     header {
-      border-bottom: 1px solid var(--border);
-      padding: 1.25rem 0;
-      position: sticky; top: 0;
-      background: rgba(14,22,38,0.93);
-      backdrop-filter: blur(14px);
-      z-index: 100;
+      background: linear-gradient(160deg, #0e1626 0%, #1a2d4a 100%);
+      border-bottom: 1px solid rgba(16,185,129,0.2);
+      padding: 60px 24px 48px;
+      text-align: center;
     }
-    .header-inner {
-      max-width: 780px; margin: 0 auto; padding: 0 1.5rem;
-      display: flex; align-items: center; gap: 0.85rem;
-    }
-    .logo {
-      width: 34px; height: 34px; background: var(--green);
-      border-radius: 9px; display: flex; align-items: center; justify-content: center;
-      font-family: 'DM Serif Display', serif; font-size: 1rem; color: #fff;
-    }
-    .site-name { font-family: 'DM Serif Display', serif; font-size: 1.2rem; }
-    .badge {
-      margin-left: auto; font-size: 0.68rem; font-weight: 500;
-      letter-spacing: 0.07em; text-transform: uppercase;
-      color: var(--green); border: 1px solid var(--green-border);
-      padding: 0.2rem 0.6rem; border-radius: 100px;
-    }
-    main { max-width: 780px; margin: 0 auto; padding: 3.5rem 1.5rem 6rem; }
-    .lang-toggle { display: flex; gap: 0.5rem; margin-bottom: 2.5rem; }
-    .lang-btn {
-      padding: 0.35rem 1rem; border-radius: 6px;
-      border: 1px solid var(--border); background: transparent;
-      color: var(--muted); font-family: 'DM Sans', sans-serif;
-      font-size: 0.85rem; cursor: pointer; transition: all 0.2s;
-    }
-    .lang-btn.active { background: var(--green); border-color: var(--green); color: #fff; }
-    .lang-btn:hover:not(.active) { border-color: var(--green); color: var(--green); }
-    .hero { margin-bottom: 2.5rem; padding-bottom: 2.5rem; border-bottom: 1px solid var(--border); }
-    .hero h1 {
+
+    .logo-mark {
+      display: inline-block;
       font-family: 'DM Serif Display', serif;
-      font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.15; margin-bottom: 0.85rem;
+      font-size: 28px;
+      letter-spacing: 6px;
+      color: var(--green);
+      margin-bottom: 24px;
     }
-    .hero h1 em { font-style: italic; color: var(--green); }
-    .meta { font-size: 0.82rem; color: var(--muted); }
-    .meta span { color: var(--text); font-weight: 500; }
-    .intro-box {
-      background: var(--green-dim); border: 1px solid var(--green-border);
-      border-radius: 10px; padding: 1.25rem 1.5rem; margin-bottom: 2.5rem;
-      font-size: 0.93rem; color: rgba(240,244,248,0.85); line-height: 1.7;
+
+    header h1 {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(32px, 6vw, 52px);
+      font-weight: 400;
+      line-height: 1.15;
+      margin-bottom: 16px;
     }
-    .intro-box strong { color: var(--text); }
-    section { margin-bottom: 2.25rem; }
-    h2 {
-      font-family: 'DM Sans', sans-serif; font-size: 1.05rem; font-weight: 500;
-      color: var(--green); margin-bottom: 0.75rem; display: flex; align-items: center; gap: 0.6rem;
+
+    header h1 em {
+      font-style: italic;
+      color: var(--green);
     }
-    h2 .num {
-      font-size: 0.68rem; letter-spacing: 0.06em; color: var(--green);
-      background: var(--green-dim); border: 1px solid var(--green-border);
-      padding: 0.12rem 0.45rem; border-radius: 4px;
+
+    .meta {
+      font-size: 13px;
+      color: var(--white-40);
+      letter-spacing: 0.5px;
+      margin-top: 12px;
     }
-    .body-text {
-      color: rgba(240,244,248,0.82); font-size: 0.93rem;
-      line-height: 1.75; white-space: pre-line;
+
+    .lang-switch {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 20px;
     }
-    .body-text strong { color: var(--text); font-weight: 500; }
-    .highlight-box {
-      background: var(--green-dim); border: 1px solid var(--green-border);
-      border-radius: 10px; padding: 1.25rem 1.5rem; margin-top: 2rem;
+
+    .lang-switch a {
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      text-decoration: none;
+      padding: 6px 14px;
+      border-radius: 20px;
+      border: 1px solid rgba(16,185,129,0.3);
+      color: var(--green);
+      transition: all 0.2s;
     }
-    .hb-title {
-      font-size: 1rem; font-weight: 700; color: var(--green);
-      margin-bottom: 0.5rem;
+
+    .lang-switch a:hover,
+    .lang-switch a.active {
+      background: var(--green);
+      color: var(--navy);
     }
-    .highlight-box p {
-      font-size: 0.9rem; color: rgba(240,244,248,0.85); line-height: 1.6;
+
+    /* ── Trust bar ── */
+    .trust-bar {
+      background: rgba(16,185,129,0.08);
+      border-top: 1px solid rgba(16,185,129,0.15);
+      border-bottom: 1px solid rgba(16,185,129,0.15);
+      padding: 16px 24px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--green);
+      letter-spacing: 0.3px;
     }
-    .footer-meta {
-      margin-top: 1.5rem; font-size: 0.78rem;
-      color: rgba(240,244,248,0.4); font-style: italic;
+
+    /* ── Content ── */
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 56px 24px 80px;
     }
+
+    /* ── Section ── */
+    .section {
+      margin-bottom: 48px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid var(--white-15);
+    }
+
+    .section:last-child {
+      border-bottom: none;
+    }
+
+    .section-number {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      color: var(--green);
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .section h2 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 24px;
+      font-weight: 400;
+      margin-bottom: 20px;
+      color: var(--white);
+    }
+
+    .section p {
+      color: var(--white-70);
+      margin-bottom: 12px;
+    }
+
+    /* ── Data item ── */
+    .data-item {
+      background: var(--white-15);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 12px;
+    }
+
+    .data-item-title {
+      font-weight: 600;
+      font-size: 14px;
+      color: var(--white);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .data-item-title .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--green);
+      flex-shrink: 0;
+    }
+
+    .data-item ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .data-item ul li {
+      font-size: 14px;
+      color: var(--white-70);
+      padding: 3px 0 3px 14px;
+      position: relative;
+    }
+
+    .data-item ul li::before {
+      content: '·';
+      position: absolute;
+      left: 0;
+      color: var(--green);
+    }
+
+    /* ── Deny list ── */
+    .deny-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .deny-list li {
+      font-size: 14px;
+      color: var(--white-70);
+      padding: 6px 0 6px 28px;
+      position: relative;
+      border-bottom: 1px solid var(--white-15);
+    }
+
+    .deny-list li:last-child { border-bottom: none; }
+
+    .deny-list li::before {
+      content: '✗';
+      position: absolute;
+      left: 0;
+      color: rgba(255,80,80,0.7);
+      font-size: 13px;
+    }
+
+    /* ── Check list ── */
+    .check-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .check-list li {
+      font-size: 14px;
+      color: var(--white-70);
+      padding: 6px 0 6px 28px;
+      position: relative;
+      border-bottom: 1px solid var(--white-15);
+    }
+
+    .check-list li:last-child { border-bottom: none; }
+
+    .check-list li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: var(--green);
+      font-size: 13px;
+    }
+
+    /* ── Callout ── */
+    .callout {
+      background: rgba(16,185,129,0.08);
+      border: 1px solid rgba(16,185,129,0.25);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin: 20px 0;
+    }
+
+    .callout p {
+      color: var(--white-70);
+      font-size: 14px;
+      margin-bottom: 0;
+    }
+
+    .callout strong {
+      color: var(--green);
+      font-size: 15px;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    /* ── Warning callout ── */
+    .callout-warn {
+      background: rgba(212,175,55,0.07);
+      border: 1px solid rgba(212,175,55,0.25);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin: 20px 0;
+    }
+
+    .callout-warn p {
+      color: var(--white-70);
+      font-size: 14px;
+      margin-bottom: 0;
+    }
+
+    .callout-warn strong {
+      color: var(--gold);
+      font-size: 15px;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    /* ── Third party table ── */
+    .third-party {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 16px;
+      font-size: 14px;
+    }
+
+    .third-party th {
+      text-align: left;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--white-40);
+      padding: 10px 16px;
+      border-bottom: 1px solid var(--white-15);
+    }
+
+    .third-party td {
+      padding: 14px 16px;
+      color: var(--white-70);
+      border-bottom: 1px solid var(--white-15);
+      vertical-align: top;
+    }
+
+    .third-party tr:last-child td { border-bottom: none; }
+
+    .third-party td:first-child {
+      color: var(--white);
+      font-weight: 500;
+      white-space: nowrap;
+    }
+
+    /* ── Contact ── */
+    .contact-box {
+      background: var(--navy-mid);
+      border-radius: 16px;
+      padding: 32px;
+      text-align: center;
+      margin-top: 16px;
+    }
+
+    .contact-box p { margin-bottom: 4px; }
+
+    .contact-box a {
+      color: var(--green);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .contact-box a:hover { text-decoration: underline; }
+
+    /* ── Footer ── */
     footer {
-      border-top: 1px solid var(--border); padding: 1.75rem;
-      text-align: center; font-size: 0.78rem; color: var(--muted);
+      background: #080f1c;
+      border-top: 1px solid var(--white-15);
+      padding: 32px 24px;
+      text-align: center;
     }
-    footer a { color: var(--green); text-decoration: none; }
-    [data-lang="es"] { display: none; }
-    @media (max-width: 600px) { main { padding: 2rem 1.1rem 4rem; } }
+
+    footer p {
+      font-size: 13px;
+      color: var(--white-40);
+    }
+
+    footer .shield {
+      font-size: 28px;
+      margin-bottom: 12px;
+    }
+
+    /* ── Spanish hidden by default ── */
+    .es { display: none; }
+
+    /* ── Responsive ── */
+    @media (max-width: 600px) {
+      .third-party th:nth-child(3),
+      .third-party td:nth-child(3) { display: none; }
+    }
   </style>
 </head>
 <body>
 
+<!-- ═══════════════════════════════════════════════════ HEADER -->
 <header>
-  <div class="header-inner">
-    <div class="logo">S</div>
-    <span class="site-name">SANA</span>
-    <span class="badge">Privacy Policy</span>
+  <div class="logo-mark">SANA</div>
+  <h1>Your privacy is<br><em>non-negotiable.</em></h1>
+  <p class="meta">Effective Date: May 1, 2026 &nbsp;·&nbsp; Version 1.1</p>
+  <div class="lang-switch">
+    <a href="#" class="active" onclick="showLang('en');return false;">English</a>
+    <a href="#" onclick="showLang('es');return false;">Español</a>
   </div>
 </header>
 
-<main>
-  <div class="lang-toggle">
-    <button class="lang-btn active" onclick="setLang('en')">English</button>
-    <button class="lang-btn" onclick="setLang('es')">Español</button>
+<div class="trust-bar">
+  🔒 &nbsp; SANA will never share your data with immigration authorities, law enforcement, or advertisers — ever.
+</div>
+
+<!-- ═══════════════════════════════════════════════════ ENGLISH -->
+<div id="lang-en" class="en-content">
+<div class="container">
+
+  <div class="section">
+    <p>SANA is committed to protecting the privacy and security of our users, especially members of vulnerable immigrant communities. This Privacy Policy explains what data we collect, how we use it, and your rights. We collect only what is absolutely necessary — and we will never sell, share, or monetize your personal information.</p>
   </div>
 
-  <!-- ENGLISH -->
-  <div data-lang="en">
-    <div class="hero">
-      <h1>Your privacy is<br><em>non-negotiable.</em></h1>
-      <p class="meta">Effective Date: <span>February 1, 2026</span> &nbsp;·&nbsp; Version <span>1.0</span></p>
+  <!-- 01 -->
+  <div class="section">
+    <div class="section-number">01</div>
+    <h2>Information We Collect</h2>
+
+    <div class="data-item">
+      <div class="data-item-title"><span class="dot"></span>Phone Number (Required)</div>
+      <ul>
+        <li>Used only for account authentication via SMS verification</li>
+        <li>Stored securely in Firebase Authentication</li>
+        <li>Never shared with third parties</li>
+        <li>Never used for marketing</li>
+      </ul>
     </div>
 
-    <div class="intro-box">
-      <strong>SANA is committed to protecting the privacy and security of our users, especially members of vulnerable immigrant communities.</strong> This Privacy Policy explains what data we collect, how we use it, and your rights. We collect only what is absolutely necessary — and we will never sell, share, or monetize your personal information.
+    <div class="data-item">
+      <div class="data-item-title"><span class="dot"></span>Emergency Contacts (Optional)</div>
+      <ul>
+        <li>Names and phone numbers you choose to save</li>
+        <li>Stored securely in Firebase (Google Cloud), encrypted in transit and at rest</li>
+        <li>Only accessible to your account</li>
+        <li>Never shared with any third party</li>
+      </ul>
     </div>
 
-    <section>
-      <h2><span class="num">01</span> Information We Collect</h2>
-      <p class="body-text"><strong>Phone Number (Required):</strong>
-• Used only for account authentication via SMS verification
-• Stored securely in Firebase Authentication
-• Never shared with third parties
-• Never used for marketing
-
-<strong>Emergency Contacts (Optional):</strong>
-• Names and phone numbers you choose to save
-• Stored locally on your device by default
-• Only synced to cloud if you explicitly enable sync
-• Encrypted in transit and at rest when cloud sync is enabled
-
-<strong>Location Data (Temporary):</strong>
-• Used only when you actively use the map feature
-• Never tracked in the background
-• Never stored permanently
-• Used only to show nearby resources
-
-<strong>Usage Analytics (Anonymous):</strong>
-• Which features you use (e.g., "viewed script", "searched resources")
-• App crashes and errors — device type and OS version
-• NO personal identifying information — cannot be linked back to you</p>
-    </section>
-
-    <section>
-      <h2><span class="num">02</span> What We Do NOT Collect</h2>
-      <p class="body-text">✗ Immigration status
-✗ Personal documents (passport, visa, ID copies)
-✗ Background location tracking
-✗ Browsing history
-✗ Social media profiles
-✗ Financial information
-✗ Contacts from your phone (only what you manually add)
-✗ Photos or media files</p>
-    </section>
-
-    <section>
-      <h2><span class="num">03</span> How We Use Your Information</h2>
-      <p class="body-text"><strong>Phone Number:</strong> Verify identity at login, prevent unauthorized access, send one-time codes.
-
-<strong>Emergency Contacts:</strong> Display them when you need them, enable quick calling in emergencies.
-
-<strong>Location Data:</strong> Show resources near you, calculate distances to consulates and legal aid centers.
-
-<strong>Analytics:</strong> Understand which features are most useful, fix bugs, improve the app experience.</p>
-    </section>
-
-    <section>
-      <h2><span class="num">04</span> Data Storage &amp; Security</h2>
-      <p class="body-text"><strong>Local Storage (Your Device):</strong>
-• Emergency contacts in encrypted local database by default
-• App preferences, settings, and downloaded scripts for offline access
-
-<strong>Cloud Storage (Firebase – Google):</strong>
-• Phone number (hashed) in Firebase Authentication
-• Emergency contacts only if you enable cloud sync (encrypted)
-• Anonymous usage analytics
-
-<strong>Security Measures:</strong>
-• All data encrypted in transit (HTTPS/TLS) and at rest
-• Firebase security rules prevent unauthorized access
-• No data stored on our own servers</p>
-    </section>
-
-    <section>
-      <h2><span class="num">05</span> Data Sharing</h2>
-      <p class="body-text"><strong>WE DO NOT SELL YOUR DATA. Period.</strong>
-
-<strong>Firebase (Google Cloud)</strong> — authentication and optional contact sync, subject to Google's privacy policy, US data centers.
-<strong>Google Maps</strong> — temporary location data only when you use the map.
-<strong>Firebase Analytics</strong> — anonymous usage statistics only, cannot identify individuals.
-
-<strong>WE NEVER SHARE DATA WITH:</strong>
-✗ Immigration authorities (ICE, CBP, USCIS)
-✗ Law enforcement (unless legally required by valid court order)
-✗ Advertisers, data brokers, or any government agencies</p>
-    </section>
-
-    <section>
-      <h2><span class="num">06</span> Your Privacy Rights</h2>
-      <p class="body-text">• <strong>Access:</strong> View all data we hold about you, export emergency contacts
-• <strong>Delete:</strong> Remove individual contacts or your entire account (immediate and permanent)
-• <strong>Location:</strong> Deny permission anytime in device settings — app still works via manual search
-• <strong>Analytics:</strong> Opt out in MySANA → Privacy → Share Usage Data</p>
-    </section>
-
-    <section>
-      <h2><span class="num">07</span> Data Retention</h2>
-      <p class="body-text">• Account data: Until you delete your account
-• Emergency contacts: Until you delete them or your account
-• Location data: Immediately discarded after each map search
-• Analytics: Aggregated anonymous data retained indefinitely
-
-When you delete your account: all data permanently deleted within 24 hours, backups purged within 30 days. No recovery after deletion.</p>
-    </section>
-
-    <section>
-      <h2><span class="num">08</span> Children's Privacy (COPPA)</h2>
-      <p class="body-text">SANA is not intended for children under 13. We do not knowingly collect their data and will delete any such account immediately upon discovery.
-
-Parents: contact us at <strong>sananuevayork@gmail.com</strong></p>
-    </section>
-
-    <section>
-      <h2><span class="num">09</span> International Users (GDPR)</h2>
-      <p class="body-text">For users in the EEA, UK, or Switzerland — you have the right to access, rectify, erase, restrict, port, and object to processing of your data. Data may be transferred to the US (Firebase) under standard contractual clauses.
-
-To exercise your rights: <strong>sananuevayork@gmail.com</strong></p>
-    </section>
-
-    <section>
-      <h2><span class="num">10</span> California Privacy Rights (CCPA)</h2>
-      <p class="body-text">We do NOT sell your personal information. California residents may know, access, delete, and port their data, and may not be discriminated against for exercising these rights.
-
-CCPA requests: <strong>sananuevayork@gmail.com</strong></p>
-    </section>
-
-    <section>
-      <h2><span class="num">11</span> Changes to This Policy</h2>
-      <p class="body-text">We will notify you of material changes via in-app notification and update the Effective Date above. Continued use after changes constitutes acceptance.</p>
-    </section>
-
-    <section>
-      <h2><span class="num">12</span> Security Recommendations</h2>
-      <p class="body-text">✓ Enable device passcode or biometric lock
-✓ Keep your phone updated (iOS/Android)
-✓ Never share your verification codes
-✓ Log out on shared devices
-✓ Review emergency contacts periodically</p>
-    </section>
-
-    <section>
-      <h2><span class="num">13</span> Contact Us</h2>
-      <p class="body-text"><strong>Email:</strong> sananuevayork@gmail.com
-<strong>Response time:</strong> Within 5 business days
-
-For urgent account deletion, use the in-app "Delete Account" feature — instant.
-
-SANA App · New York, NY · United States</p>
-    </section>
-
-    <div class="highlight-box">
-      <div class="hb-title">🔒 Your Privacy Matters</div>
-      <p>We built SANA for immigrant communities who deserve safety, dignity, and privacy. We will never compromise your trust.</p>
+    <div class="data-item">
+      <div class="data-item-title"><span class="dot"></span>Location Data (Temporary)</div>
+      <ul>
+        <li>Used only when you actively use the map feature</li>
+        <li>Never tracked in the background</li>
+        <li>Never stored permanently</li>
+        <li>Used only to show nearby resources</li>
+      </ul>
     </div>
-    <p class="footer-meta">Last Updated: February 1, 2026 · Version 1.0</p>
+
+    <div class="data-item">
+      <div class="data-item-title"><span class="dot"></span>AI Assistant Queries (Optional)</div>
+      <ul>
+        <li>When you use the SANA AI Assistant, your question is sent to Anthropic (Claude API) via an encrypted proxy server</li>
+        <li>Queries are not stored by SANA after the response is delivered</li>
+        <li>Query frequency is tracked for rate-limiting purposes only (no content stored)</li>
+        <li>Subject to Anthropic's Privacy Policy: <a href="https://www.anthropic.com/privacy" style="color:var(--green)">anthropic.com/privacy</a></li>
+      </ul>
+    </div>
+
+    <div class="data-item">
+      <div class="data-item-title"><span class="dot"></span>Usage Analytics (Anonymous)</div>
+      <ul>
+        <li>Which features you use (e.g., "viewed script", "searched resources")</li>
+        <li>App crashes and errors, device type, and OS version</li>
+        <li>No personal identifying information — cannot be linked back to you</li>
+      </ul>
+    </div>
+
+    <div class="data-item">
+      <div class="data-item-title"><span class="dot"></span>Subscription Data (SANA Plus)</div>
+      <ul>
+        <li>If you purchase SANA Plus, your subscription status is managed entirely by Apple</li>
+        <li>We receive only confirmation of your subscription status (active/inactive)</li>
+        <li>We never receive or store your payment details, credit card information, or billing address</li>
+        <li>Payment processing is governed by Apple's Privacy Policy</li>
+      </ul>
+    </div>
   </div>
 
-  <!-- ESPAÑOL -->
-  <div data-lang="es">
-    <div class="hero">
-      <h1>Tu privacidad es<br><em>innegociable.</em></h1>
-      <p class="meta">Fecha de Vigencia: <span>1 de Febrero de 2026</span> &nbsp;·&nbsp; Versión <span>1.0</span></p>
-    </div>
-
-    <div class="intro-box">
-      <strong>SANA está comprometida a proteger la privacidad y seguridad de nuestros usuarios, especialmente miembros de comunidades inmigrantes vulnerables.</strong> Esta Política de Privacidad explica qué datos recopilamos, cómo los usamos y sus derechos. Solo recopilamos lo absolutamente necesario — y nunca venderemos, compartiremos ni monetizaremos su información personal.
-    </div>
-
-    <section>
-      <h2><span class="num">01</span> Información Que Recopilamos</h2>
-      <p class="body-text"><strong>Número de Teléfono (Requerido):</strong>
-• Usado solo para autenticación vía SMS
-• Almacenado seguramente en Firebase Authentication
-• Nunca compartido con terceros ni usado para marketing
-
-<strong>Contactos de Emergencia (Opcional):</strong>
-• Almacenados localmente en su dispositivo por defecto
-• Solo sincronizados a la nube si lo habilita explícitamente
-• Encriptados en tránsito y en reposo
-
-<strong>Datos de Ubicación (Temporal):</strong>
-• Usados solo cuando usa el mapa — nunca en segundo plano
-• Nunca almacenados permanentemente
-
-<strong>Análisis de Uso (Anónimo):</strong>
-• Qué funciones usa, fallos, tipo de dispositivo
-• NINGUNA información personal identificable</p>
-    </section>
-
-    <section>
-      <h2><span class="num">02</span> Lo Que NO Recopilamos</h2>
-      <p class="body-text">✗ Estatus migratorio
-✗ Documentos personales (pasaporte, visa, ID)
-✗ Rastreo de ubicación en segundo plano
-✗ Historial de navegación o redes sociales
-✗ Información financiera
-✗ Contactos de su teléfono (solo los que agregue manualmente)
-✗ Fotos o archivos multimedia</p>
-    </section>
-
-    <section>
-      <h2><span class="num">03</span> Cómo Usamos Su Información</h2>
-      <p class="body-text"><strong>Número de Teléfono:</strong> Verificar identidad, prevenir acceso no autorizado, enviar códigos de un solo uso.
-
-<strong>Contactos de Emergencia:</strong> Mostrarlos cuando los necesite, permitir llamadas rápidas.
-
-<strong>Ubicación:</strong> Mostrar recursos cercanos, calcular distancias a consulados y centros de ayuda legal.
-
-<strong>Análisis:</strong> Mejorar la app, corregir errores, entender qué funciones son más útiles.</p>
-    </section>
-
-    <section>
-      <h2><span class="num">04</span> Almacenamiento y Seguridad</h2>
-      <p class="body-text"><strong>Local:</strong> Contactos encriptados en su dispositivo, preferencias, guiones descargados.
-
-<strong>Nube (Firebase – Google):</strong> Número de teléfono encriptado, contactos solo si activa sincronización, analytics anónimos.
-
-<strong>Seguridad:</strong> Encriptación HTTPS/TLS, datos en reposo encriptados, reglas de seguridad Firebase. Sin servidores propios.</p>
-    </section>
-
-    <section>
-      <h2><span class="num">05</span> Compartir Datos</h2>
-      <p class="body-text"><strong>NO VENDEMOS SUS DATOS. Punto.</strong>
-
-Solo compartimos con: <strong>Firebase</strong> (autenticación y sincronización), <strong>Google Maps</strong> (ubicación temporal), <strong>Firebase Analytics</strong> (estadísticas anónimas).
-
-<strong>NUNCA COMPARTIMOS CON:</strong>
-✗ ICE, CBP, USCIS ni ninguna autoridad migratoria
-✗ Fuerzas del orden (solo por orden judicial válida)
-✗ Anunciantes, intermediarios de datos ni agencias gubernamentales</p>
-    </section>
-
-    <section>
-      <h2><span class="num">06</span> Sus Derechos</h2>
-      <p class="body-text">• <strong>Acceso:</strong> Ver todos sus datos, exportar contactos
-• <strong>Eliminación:</strong> Borrar contactos individuales o cuenta completa (inmediato y permanente)
-• <strong>Ubicación:</strong> Denegar permiso en configuración del dispositivo — la app sigue funcionando
-• <strong>Analytics:</strong> Desactivar en MiSANA → Privacidad → Compartir Datos de Uso</p>
-    </section>
-
-    <section>
-      <h2><span class="num">07</span> Retención de Datos</h2>
-      <p class="body-text">• Datos de cuenta: Hasta que elimine su cuenta
-• Contactos de emergencia: Hasta que los elimine
-• Ubicación: Descartada inmediatamente después de cada búsqueda
-
-Al eliminar su cuenta: datos eliminados en 24 horas, copias de seguridad en 30 días. Sin recuperación después.</p>
-    </section>
-
-    <section>
-      <h2><span class="num">08</span> Privacidad Infantil (COPPA)</h2>
-      <p class="body-text">SANA no está destinada a menores de 13 años. Eliminaremos cualquier cuenta de menor inmediatamente.
-
-Padres: <strong>sananuevayork@gmail.com</strong></p>
-    </section>
-
-    <section>
-      <h2><span class="num">09</span> Usuarios Internacionales (GDPR)</h2>
-      <p class="body-text">Usuarios en el AEE, Reino Unido o Suiza tienen derecho a acceder, rectificar, eliminar, restringir, portar y oponerse al procesamiento de sus datos.
-
-Para ejercer sus derechos: <strong>sananuevayork@gmail.com</strong></p>
-    </section>
-
-    <section>
-      <h2><span class="num">10</span> Derechos de California (CCPA)</h2>
-      <p class="body-text">No vendemos su información personal. Residentes de California pueden conocer, acceder, eliminar y portar su información sin discriminación.
-
-Solicitudes CCPA: <strong>sananuevayork@gmail.com</strong></p>
-    </section>
-
-    <section>
-      <h2><span class="num">11</span> Cambios a Esta Política</h2>
-      <p class="body-text">Notificaremos cambios importantes dentro de la app y actualizaremos la Fecha de Vigencia. El uso continuo constituye aceptación.</p>
-    </section>
-
-    <section>
-      <h2><span class="num">12</span> Recomendaciones de Seguridad</h2>
-      <p class="body-text">✓ Active código de acceso o bloqueo biométrico
-✓ Mantenga su teléfono actualizado
-✓ Nunca comparta sus códigos de verificación
-✓ Cierre sesión en dispositivos compartidos
-✓ Revise sus contactos de emergencia periódicamente</p>
-    </section>
-
-    <section>
-      <h2><span class="num">13</span> Contáctenos</h2>
-      <p class="body-text"><strong>Email:</strong> sananuevayork@gmail.com
-<strong>Tiempo de respuesta:</strong> Dentro de 5 días hábiles
-
-Para eliminación urgente: use "Eliminar Cuenta" en la app (instantáneo).
-
-SANA App · Nueva York, NY · Estados Unidos</p>
-    </section>
-
-    <div class="highlight-box">
-      <div class="hb-title">🔒 Su Privacidad Importa</div>
-      <p>Construimos SANA para comunidades inmigrantes que merecen seguridad, dignidad y privacidad. Nunca comprometeremos su confianza.</p>
-    </div>
-    <p class="footer-meta">Última Actualización: 1 de Febrero de 2026 · Versión 1.0</p>
+  <!-- 02 -->
+  <div class="section">
+    <div class="section-number">02</div>
+    <h2>What We Do NOT Collect</h2>
+    <ul class="deny-list">
+      <li>Immigration status</li>
+      <li>Personal documents (passport, visa, ID copies)</li>
+      <li>Background location tracking</li>
+      <li>Browsing history</li>
+      <li>Social media profiles</li>
+      <li>Financial or payment information</li>
+      <li>Contacts from your phone (only what you manually add)</li>
+      <li>Photos or media files (camera is used only to scan documents; images are never stored)</li>
+    </ul>
   </div>
-</main>
 
+  <!-- 03 -->
+  <div class="section">
+    <div class="section-number">03</div>
+    <h2>How We Use Your Information</h2>
+
+    <div class="data-item">
+      <div class="data-item-title"><span class="dot"></span>Phone Number</div>
+      <ul>
+        <li>Verify identity at login, prevent unauthorized access, send one-time codes</li>
+      </ul>
+    </div>
+    <div class="data-item">
+      <div class="data-item-title"><span class="dot"></span>Emergency Contacts</div>
+      <ul>
+        <li>Display them when you need them; enable quick calling in emergencies</li>
+      </ul>
+    </div>
+    <div class="data-item">
+      <div class="data-item-title"><span class="dot"></span>Location Data</div>
+      <ul>
+        <li>Show resources near you; calculate distances to consulates and legal aid centers</li>
+      </ul>
+    </div>
+    <div class="data-item">
+      <div class="data-item-title"><span class="dot"></span>AI Queries</div>
+      <ul>
+        <li>Answer your questions about immigration rights and legal resources</li>
+        <li>Rate-limit free tier usage (query count only, not content)</li>
+      </ul>
+    </div>
+    <div class="data-item">
+      <div class="data-item-title"><span class="dot"></span>Analytics</div>
+      <ul>
+        <li>Understand which features are most useful, fix bugs, improve the app experience</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 04 -->
+  <div class="section">
+    <div class="section-number">04</div>
+    <h2>Data Storage &amp; Security</h2>
+
+    <div class="data-item">
+      <div class="data-item-title"><span class="dot"></span>Cloud Storage (Firebase – Google)</div>
+      <ul>
+        <li>Phone number (hashed) in Firebase Authentication</li>
+        <li>Emergency contacts stored in Firestore, encrypted in transit and at rest</li>
+        <li>Anonymous usage analytics via Firebase Analytics</li>
+        <li>Data hosted in US-based Google Cloud data centers</li>
+      </ul>
+    </div>
+
+    <div class="data-item">
+      <div class="data-item-title"><span class="dot"></span>AI Queries (Anthropic)</div>
+      <ul>
+        <li>Queries routed through SANA's encrypted Cloud Function proxy</li>
+        <li>Not stored on SANA servers after response is delivered</li>
+        <li>Subject to Anthropic's data retention policies</li>
+      </ul>
+    </div>
+
+    <div class="data-item">
+      <div class="data-item-title"><span class="dot"></span>Security Measures</div>
+      <ul>
+        <li>All data encrypted in transit (HTTPS/TLS) and at rest</li>
+        <li>Firebase security rules prevent unauthorized access to any user's data</li>
+        <li>No sensitive data stored on SANA's own servers</li>
+        <li>API keys never exposed in the app — all AI requests route through server-side proxy</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 05 -->
+  <div class="section">
+    <div class="section-number">05</div>
+    <h2>Data Sharing</h2>
+
+    <div class="callout">
+      <strong>WE DO NOT SELL YOUR DATA. Period.</strong>
+      <p>We have never sold, and will never sell, your personal information to any third party.</p>
+    </div>
+
+    <p>We use the following trusted service providers solely to operate SANA:</p>
+
+    <table class="third-party">
+      <thead>
+        <tr>
+          <th>Provider</th>
+          <th>Purpose</th>
+          <th>Data Shared</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Firebase (Google)</td>
+          <td>Authentication, database, analytics</td>
+          <td>Phone number (hashed), contacts, anonymous usage</td>
+        </tr>
+        <tr>
+          <td>Google Maps</td>
+          <td>Map display and resource locations</td>
+          <td>Temporary location data only when map is active</td>
+        </tr>
+        <tr>
+          <td>Anthropic</td>
+          <td>AI Assistant responses</td>
+          <td>Your question text when you use the AI Assistant</td>
+        </tr>
+        <tr>
+          <td>Apple</td>
+          <td>Subscription billing (SANA Plus)</td>
+          <td>Subscription status confirmation only</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="callout-warn" style="margin-top:24px;">
+      <strong>We NEVER share data with:</strong>
+      <p>✗ &nbsp;Immigration authorities (ICE, CBP, USCIS)<br>
+         ✗ &nbsp;Law enforcement (unless legally required by a valid court order)<br>
+         ✗ &nbsp;Advertisers, data brokers, or marketing companies<br>
+         ✗ &nbsp;Any government agency for surveillance purposes</p>
+    </div>
+  </div>
+
+  <!-- 06 -->
+  <div class="section">
+    <div class="section-number">06</div>
+    <h2>Your Privacy Rights</h2>
+    <ul class="check-list">
+      <li><strong>Access:</strong> View all data we hold about you; export emergency contacts anytime</li>
+      <li><strong>Delete:</strong> Remove individual contacts or your entire account — immediate and permanent</li>
+      <li><strong>Location:</strong> Deny location permission anytime in device Settings — app still works via manual search</li>
+      <li><strong>AI Consent:</strong> Revoke AI Assistant consent anytime in MiSANA → Privacy settings</li>
+      <li><strong>Analytics:</strong> Opt out in MiSANA → Privacy → Share Usage Data</li>
+      <li><strong>Subscription:</strong> Cancel SANA Plus anytime in iPhone Settings → Apple ID → Subscriptions</li>
+    </ul>
+  </div>
+
+  <!-- 07 -->
+  <div class="section">
+    <div class="section-number">07</div>
+    <h2>Data Retention</h2>
+    <ul class="check-list">
+      <li>Account data: Until you delete your account</li>
+      <li>Emergency contacts: Until you delete them or your account</li>
+      <li>Location data: Immediately discarded after each map session</li>
+      <li>AI query content: Not retained by SANA after response delivery</li>
+      <li>Analytics: Aggregated anonymous data retained indefinitely</li>
+    </ul>
+
+    <div class="callout" style="margin-top:20px;">
+      <strong>When you delete your account:</strong>
+      <p>All data is permanently deleted within 24 hours. Backups are purged within 30 days. There is no recovery after deletion.</p>
+    </div>
+  </div>
+
+  <!-- 08 -->
+  <div class="section">
+    <div class="section-number">08</div>
+    <h2>Children's Privacy (COPPA)</h2>
+    <p>SANA is not intended for children under 13. We do not knowingly collect data from children and will delete any such account immediately upon discovery.</p>
+    <p>Parents or guardians: contact us at <a href="mailto:sananuevayork@gmail.com" style="color:var(--green)">sananuevayork@gmail.com</a></p>
+  </div>
+
+  <!-- 09 -->
+  <div class="section">
+    <div class="section-number">09</div>
+    <h2>International Users (GDPR)</h2>
+    <p>For users in the EEA, UK, or Switzerland — you have the right to access, rectify, erase, restrict, port, and object to processing of your data. Data may be transferred to the US (Firebase, Anthropic) under standard contractual clauses.</p>
+    <p>To exercise your rights: <a href="mailto:sananuevayork@gmail.com" style="color:var(--green)">sananuevayork@gmail.com</a></p>
+  </div>
+
+  <!-- 10 -->
+  <div class="section">
+    <div class="section-number">10</div>
+    <h2>California Privacy Rights (CCPA)</h2>
+    <p>We do <strong>not</strong> sell your personal information. California residents may request to know, access, delete, and port their data, and may not be discriminated against for exercising these rights.</p>
+    <p>CCPA requests: <a href="mailto:sananuevayork@gmail.com" style="color:var(--green)">sananuevayork@gmail.com</a></p>
+  </div>
+
+  <!-- 11 -->
+  <div class="section">
+    <div class="section-number">11</div>
+    <h2>Changes to This Policy</h2>
+    <p>We will notify you of material changes via in-app notification and update the Effective Date above. Continued use of SANA after changes constitutes acceptance of the updated policy.</p>
+  </div>
+
+  <!-- 12 -->
+  <div class="section">
+    <div class="section-number">12</div>
+    <h2>Security Recommendations</h2>
+    <ul class="check-list">
+      <li>Enable device passcode or biometric lock</li>
+      <li>Keep your iPhone updated to the latest iOS version</li>
+      <li>Never share your SMS verification codes with anyone</li>
+      <li>Log out of SANA on shared or borrowed devices</li>
+      <li>Review your emergency contacts periodically</li>
+    </ul>
+  </div>
+
+  <!-- 13 -->
+  <div class="section">
+    <div class="section-number">13</div>
+    <h2>Contact Us</h2>
+    <div class="contact-box">
+      <p style="color:var(--white-40);font-size:13px;margin-bottom:16px;">Questions, requests, or concerns about your privacy</p>
+      <p><a href="mailto:sananuevayork@gmail.com">sananuevayork@gmail.com</a></p>
+      <p style="color:var(--white-40);font-size:13px;margin-top:8px;">Response time: within 5 business days</p>
+      <p style="color:var(--white-40);font-size:13px;margin-top:16px;">For urgent account deletion, use the in-app <strong style="color:var(--white-70)">"Delete Account"</strong> feature — instant and permanent.</p>
+      <p style="color:var(--white-40);font-size:13px;margin-top:12px;">SANA App &nbsp;·&nbsp; New York, NY &nbsp;·&nbsp; United States<br>Operated by Piquete Capital LLC</p>
+    </div>
+  </div>
+
+</div><!-- /container -->
+</div><!-- /lang-en -->
+
+
+<!-- ═══════════════════════════════════════════════════ ESPAÑOL -->
+<div id="lang-es" style="display:none">
+<div class="container">
+
+  <div class="section">
+    <p>SANA está comprometida a proteger la privacidad y seguridad de nuestros usuarios, especialmente los miembros de comunidades inmigrantes vulnerables. Esta Política de Privacidad explica qué datos recopilamos, cómo los usamos y tus derechos. Solo recopilamos lo absolutamente necesario — y nunca venderemos, compartiremos ni monetizaremos tu información personal.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-number">01</div>
+    <h2>Información que Recopilamos</h2>
+
+    <div class="data-item">
+      <div class="data-item-title"><span class="dot"></span>Número de Teléfono (Requerido)</div>
+      <ul>
+        <li>Usado solo para autenticación de cuenta mediante verificación por SMS</li>
+        <li>Almacenado de forma segura en Firebase Authentication</li>
+        <li>Nunca compartido con terceros</li>
+        <li>Nunca usado para marketing</li>
+      </ul>
+    </div>
+
+    <div class="data-item">
+      <div class="data-item-title"><span class="dot"></span>Contactos de Emergencia (Opcional)</div>
+      <ul>
+        <li>Nombres y números de teléfono que eliges guardar</li>
+        <li>Almacenados de forma segura en Firebase (Google Cloud), cifrados en tránsito y en reposo</li>
+        <li>Solo accesibles desde tu cuenta</li>
+        <li>Nunca compartidos con ningún tercero</li>
+      </ul>
+    </div>
+
+    <div class="data-item">
+      <div class="data-item-title"><span class="dot"></span>Datos de Ubicación (Temporales)</div>
+      <ul>
+        <li>Usados solo cuando utilizas activamente la función de mapa</li>
+        <li>Nunca rastreados en segundo plano</li>
+        <li>Nunca almacenados de forma permanente</li>
+        <li>Usados solo para mostrar recursos cercanos</li>
+      </ul>
+    </div>
+
+    <div class="data-item">
+      <div class="data-item-title"><span class="dot"></span>Consultas al Asistente IA (Opcional)</div>
+      <ul>
+        <li>Cuando usas el Asistente IA de SANA, tu pregunta se envía a Anthropic (API de Claude) a través de un servidor proxy cifrado</li>
+        <li>Las consultas no son almacenadas por SANA después de entregar la respuesta</li>
+        <li>La frecuencia de consultas se rastrea solo para limitar el uso (sin almacenar el contenido)</li>
+        <li>Sujeto a la Política de Privacidad de Anthropic: <a href="https://www.anthropic.com/privacy" style="color:var(--green)">anthropic.com/privacy</a></li>
+      </ul>
+    </div>
+
+    <div class="data-item">
+      <div class="data-item-title"><span class="dot"></span>Análisis de Uso (Anónimo)</div>
+      <ul>
+        <li>Qué funciones usas (ej. "viste guión", "buscaste recursos")</li>
+        <li>Errores de la app, tipo de dispositivo y versión del sistema operativo</li>
+        <li>Sin información de identificación personal — no puede vincularse contigo</li>
+      </ul>
+    </div>
+
+    <div class="data-item">
+      <div class="data-item-title"><span class="dot"></span>Datos de Suscripción (SANA Plus)</div>
+      <ul>
+        <li>Si compras SANA Plus, tu suscripción es gestionada completamente por Apple</li>
+        <li>Solo recibimos confirmación de tu estado de suscripción (activo/inactivo)</li>
+        <li>Nunca recibimos ni almacenamos datos de pago ni información de tarjeta de crédito</li>
+        <li>El procesamiento de pagos se rige por la Política de Privacidad de Apple</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-number">02</div>
+    <h2>Lo que NO Recopilamos</h2>
+    <ul class="deny-list">
+      <li>Estado migratorio</li>
+      <li>Documentos personales (pasaporte, visa, copias de identificación)</li>
+      <li>Rastreo de ubicación en segundo plano</li>
+      <li>Historial de navegación</li>
+      <li>Perfiles de redes sociales</li>
+      <li>Información financiera o de pago</li>
+      <li>Contactos de tu teléfono (solo lo que agregas manualmente)</li>
+      <li>Fotos o archivos multimedia (la cámara solo escanea documentos; las imágenes nunca se almacenan)</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-number">03</div>
+    <h2>Cómo Usamos tu Información</h2>
+    <div class="data-item">
+      <div class="data-item-title"><span class="dot"></span>Número de Teléfono</div>
+      <ul><li>Verificar identidad al iniciar sesión, prevenir acceso no autorizado, enviar códigos de un solo uso</li></ul>
+    </div>
+    <div class="data-item">
+      <div class="data-item-title"><span class="dot"></span>Contactos de Emergencia</div>
+      <ul><li>Mostrarlos cuando los necesitas; permitir llamadas rápidas en emergencias</li></ul>
+    </div>
+    <div class="data-item">
+      <div class="data-item-title"><span class="dot"></span>Datos de Ubicación</div>
+      <ul><li>Mostrar recursos cercanos; calcular distancias a consulados y centros de ayuda legal</li></ul>
+    </div>
+    <div class="data-item">
+      <div class="data-item-title"><span class="dot"></span>Consultas IA</div>
+      <ul>
+        <li>Responder tus preguntas sobre derechos migratorios y recursos legales</li>
+        <li>Limitar el uso del nivel gratuito (solo conteo de consultas, sin contenido)</li>
+      </ul>
+    </div>
+    <div class="data-item">
+      <div class="data-item-title"><span class="dot"></span>Análisis</div>
+      <ul><li>Entender qué funciones son más útiles, corregir errores, mejorar la experiencia de la app</li></ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-number">04</div>
+    <h2>Almacenamiento y Seguridad de Datos</h2>
+    <div class="data-item">
+      <div class="data-item-title"><span class="dot"></span>Almacenamiento en la Nube (Firebase – Google)</div>
+      <ul>
+        <li>Número de teléfono (encriptado) en Firebase Authentication</li>
+        <li>Contactos de emergencia en Firestore, cifrados en tránsito y en reposo</li>
+        <li>Análisis de uso anónimos mediante Firebase Analytics</li>
+        <li>Datos alojados en centros de datos de Google Cloud en EE.UU.</li>
+      </ul>
+    </div>
+    <div class="data-item">
+      <div class="data-item-title"><span class="dot"></span>Consultas IA (Anthropic)</div>
+      <ul>
+        <li>Consultas enrutadas a través del proxy cifrado de SANA</li>
+        <li>No se almacenan en servidores de SANA después de entregar la respuesta</li>
+        <li>Sujetas a las políticas de retención de datos de Anthropic</li>
+      </ul>
+    </div>
+    <div class="data-item">
+      <div class="data-item-title"><span class="dot"></span>Medidas de Seguridad</div>
+      <ul>
+        <li>Todos los datos cifrados en tránsito (HTTPS/TLS) y en reposo</li>
+        <li>Las reglas de seguridad de Firebase impiden el acceso no autorizado</li>
+        <li>Ningún dato sensible almacenado en los servidores propios de SANA</li>
+        <li>Las claves de API nunca están expuestas en la app</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-number">05</div>
+    <h2>Compartir Datos</h2>
+    <div class="callout">
+      <strong>NO VENDEMOS TUS DATOS. Punto.</strong>
+      <p>Nunca hemos vendido, ni venderemos, tu información personal a ningún tercero.</p>
+    </div>
+    <table class="third-party">
+      <thead>
+        <tr><th>Proveedor</th><th>Propósito</th><th>Datos Compartidos</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Firebase (Google)</td><td>Autenticación, base de datos, análisis</td><td>Teléfono (encriptado), contactos, uso anónimo</td></tr>
+        <tr><td>Google Maps</td><td>Mapa y ubicaciones de recursos</td><td>Ubicación temporal solo cuando el mapa está activo</td></tr>
+        <tr><td>Anthropic</td><td>Respuestas del Asistente IA</td><td>Texto de tu pregunta cuando usas el Asistente IA</td></tr>
+        <tr><td>Apple</td><td>Facturación de suscripción (SANA Plus)</td><td>Solo confirmación del estado de suscripción</td></tr>
+      </tbody>
+    </table>
+    <div class="callout-warn" style="margin-top:24px;">
+      <strong>NUNCA compartimos datos con:</strong>
+      <p>✗ &nbsp;Autoridades de inmigración (ICE, CBP, USCIS)<br>
+         ✗ &nbsp;Fuerzas del orden (salvo orden judicial válida)<br>
+         ✗ &nbsp;Anunciantes, corredores de datos o empresas de marketing<br>
+         ✗ &nbsp;Ninguna agencia gubernamental con fines de vigilancia</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-number">06</div>
+    <h2>Tus Derechos de Privacidad</h2>
+    <ul class="check-list">
+      <li><strong>Acceso:</strong> Ver todos los datos que tenemos sobre ti; exportar contactos de emergencia en cualquier momento</li>
+      <li><strong>Eliminar:</strong> Eliminar contactos individuales o toda tu cuenta — inmediato y permanente</li>
+      <li><strong>Ubicación:</strong> Denegar permiso de ubicación en cualquier momento en Ajustes del dispositivo</li>
+      <li><strong>Consentimiento IA:</strong> Revocar el consentimiento del Asistente IA en MiSANA → Privacidad</li>
+      <li><strong>Análisis:</strong> Desactivar en MiSANA → Privacidad → Compartir Datos de Uso</li>
+      <li><strong>Suscripción:</strong> Cancelar SANA Plus en Ajustes → ID de Apple → Suscripciones</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-number">07</div>
+    <h2>Retención de Datos</h2>
+    <ul class="check-list">
+      <li>Datos de cuenta: hasta que elimines tu cuenta</li>
+      <li>Contactos de emergencia: hasta que los elimines o elimines tu cuenta</li>
+      <li>Datos de ubicación: descartados inmediatamente después de cada sesión de mapa</li>
+      <li>Contenido de consultas IA: no retenido por SANA después de entregar la respuesta</li>
+      <li>Análisis: datos anónimos agregados retenidos indefinidamente</li>
+    </ul>
+    <div class="callout" style="margin-top:20px;">
+      <strong>Cuando eliminas tu cuenta:</strong>
+      <p>Todos los datos se eliminan permanentemente en 24 horas. Las copias de seguridad se purgan en 30 días. No hay recuperación después de la eliminación.</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-number">08</div>
+    <h2>Privacidad de Menores (COPPA)</h2>
+    <p>SANA no está destinada a menores de 13 años. No recopilamos datos de menores a sabiendas y eliminaremos cualquier cuenta de este tipo inmediatamente al descubrirlo.</p>
+    <p>Padres o tutores: <a href="mailto:sananuevayork@gmail.com" style="color:var(--green)">sananuevayork@gmail.com</a></p>
+  </div>
+
+  <div class="section">
+    <div class="section-number">09</div>
+    <h2>Usuarios Internacionales (RGPD)</h2>
+    <p>Para usuarios en el EEE, Reino Unido o Suiza: tienes derecho a acceder, rectificar, suprimir, restringir, portar y oponerte al tratamiento de tus datos. Los datos pueden transferirse a EE.UU. (Firebase, Anthropic) bajo cláusulas contractuales estándar.</p>
+    <p>Para ejercer tus derechos: <a href="mailto:sananuevayork@gmail.com" style="color:var(--green)">sananuevayork@gmail.com</a></p>
+  </div>
+
+  <div class="section">
+    <div class="section-number">10</div>
+    <h2>Derechos de Privacidad de California (CCPA)</h2>
+    <p>No vendemos tu información personal. Los residentes de California pueden solicitar conocer, acceder, eliminar y portar sus datos, y no pueden ser discriminados por ejercer estos derechos.</p>
+    <p>Solicitudes CCPA: <a href="mailto:sananuevayork@gmail.com" style="color:var(--green)">sananuevayork@gmail.com</a></p>
+  </div>
+
+  <div class="section">
+    <div class="section-number">11</div>
+    <h2>Cambios en Esta Política</h2>
+    <p>Te notificaremos sobre cambios importantes mediante notificación en la app y actualizando la Fecha de Vigencia arriba. El uso continuado de SANA después de los cambios constituye aceptación de la política actualizada.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-number">12</div>
+    <h2>Recomendaciones de Seguridad</h2>
+    <ul class="check-list">
+      <li>Activa el código de acceso o bloqueo biométrico en tu dispositivo</li>
+      <li>Mantén tu iPhone actualizado a la última versión de iOS</li>
+      <li>Nunca compartas tus códigos de verificación SMS con nadie</li>
+      <li>Cierra sesión en SANA en dispositivos compartidos o prestados</li>
+      <li>Revisa tus contactos de emergencia periódicamente</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-number">13</div>
+    <h2>Contáctanos</h2>
+    <div class="contact-box">
+      <p style="color:var(--white-40);font-size:13px;margin-bottom:16px;">Preguntas, solicitudes o inquietudes sobre tu privacidad</p>
+      <p><a href="mailto:sananuevayork@gmail.com">sananuevayork@gmail.com</a></p>
+      <p style="color:var(--white-40);font-size:13px;margin-top:8px;">Tiempo de respuesta: dentro de 5 días hábiles</p>
+      <p style="color:var(--white-40);font-size:13px;margin-top:16px;">Para eliminación urgente de cuenta, usa la función <strong style="color:var(--white-70)">"Eliminar Cuenta"</strong> dentro de la app — inmediata y permanente.</p>
+      <p style="color:var(--white-40);font-size:13px;margin-top:12px;">SANA App &nbsp;·&nbsp; Nueva York, NY &nbsp;·&nbsp; Estados Unidos<br>Operado por Piquete Capital LLC</p>
+    </div>
+  </div>
+
+</div><!-- /container -->
+</div><!-- /lang-es -->
+
+<!-- ═══════════════════════════════════════════════════ FOOTER -->
 <footer>
-  <p>© 2026 SANA NYC &nbsp;·&nbsp; Built for immigrant communities in New York City &nbsp;·&nbsp; <a href="mailto:sananuevayork@gmail.com">sananuevayork@gmail.com</a></p>
+  <div class="shield">🔒</div>
+  <p>Built by immigrants, for immigrants.</p>
+  <p style="margin-top:8px;">Effective May 1, 2026 &nbsp;·&nbsp; Version 1.1 &nbsp;·&nbsp; Piquete Capital LLC</p>
+  <p style="margin-top:8px;"><a href="mailto:sananuevayork@gmail.com" style="color:var(--green);text-decoration:none">sananuevayork@gmail.com</a></p>
 </footer>
 
 <script>
-  function setLang(lang) {
-    document.querySelectorAll('[data-lang]').forEach(el => {
-      el.style.display = el.dataset.lang === lang ? 'block' : 'none';
+  function showLang(lang) {
+    document.getElementById('lang-en').style.display = lang === 'en' ? 'block' : 'none';
+    document.getElementById('lang-es').style.display = lang === 'es' ? 'block' : 'none';
+    document.querySelectorAll('.lang-switch a').forEach(function(a) {
+      a.classList.remove('active');
     });
-    document.querySelectorAll('.lang-btn').forEach(btn => {
-      btn.classList.toggle('active', btn.textContent.toLowerCase().includes(lang === 'en' ? 'english' : 'español'));
-    });
+    event.target.classList.add('active');
   }
+  // Show English by default
+  document.getElementById('lang-en').style.display = 'block';
 </script>
+
 </body>
 </html>
